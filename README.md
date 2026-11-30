@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0B3C5D,50:1D6A96,100:328CC1&height=240&section=header&text=Jestin%20M%20K&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Full-Stack%20Developer%20%E2%80%A2%20Flutter%20%E2%80%A2%20AI%20Applications&descAlignY=64&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B3C5D,50:1D6A96,100:328CC1&height=240&section=header&text=Jestin%20M%20K&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Full-Stack%20Developer%20%E2%80%A2%20Flutter%20%E2%80%A2%20AI%20Applications&descAlignY=64&descSize=18" width="100%"/>
 
 <a href="https://github.com/jestinkm">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=328CC1&center=true&vCenter=true&width=900&height=60&lines=Hi+there%2C+I'm+Jestin+%F0%9F%91%8B;Building+reliable+software+and+useful+products;Full-Stack+%7C+Java+%7C+Flutter+%7C+React;Exploring+AI%2FML+and+secure+systems;750%2B+LeetCode+%7C+CodeChef+4%E2%98%85;Always+learning.+Always+building." alt="Typing animation"/>
