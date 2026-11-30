@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B3C5D,50:1D6A96,100:328CC1&height=240&section=header&text=Jestin%20M%20K&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Full-Stack%20Developer%20%E2%80%A2%20Flutter%20%E2%80%A2%20AI%20Applications&descAlignY=64&descSize=18" width="100%"/>
+<img src="assets/header.svg" width="100%" alt="Jestin M K header"/>
 
 <a href="https://github.com/jestinkm">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=328CC1&center=true&vCenter=true&width=900&height=60&lines=Hi+there%2C+I'm+Jestin+%F0%9F%91%8B;Building+reliable+software+and+useful+products;Full-Stack+%7C+Java+%7C+Flutter+%7C+React;Exploring+AI%2FML+and+secure+systems;750%2B+LeetCode+%7C+CodeChef+4%E2%98%85;Always+learning.+Always+building." alt="Typing animation"/>
@@ -59,6 +59,23 @@
 </td>
 </tr>
 </table>
+
+---
+
+## 🤖 Coding Mode: ON
+
+<div align="center">
+
+<img src="assets/coding-bot.svg" width="46%" alt="Coding bot typing animation"/>
+<img src="assets/laptop.svg" width="50%" alt="Laptop with code typing animation"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Coffee-Loaded%20%E2%98%95-6F4E37?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Bugs-Debugging%20in%20progress-ff5f56?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Commits-Shipping%20daily-27c93f?style=for-the-badge"/>
+
+</div>
 
 ---
 
@@ -368,6 +385,6 @@ I'm always happy to connect with developers, collaborate on innovative projects,
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:328CC1,50:1D6A96,100:0B3C5D&height=120&section=footer&animation=twinkling"/>
+<img src="assets/footer.svg" width="100%" alt="footer"/>
 
 </div>
