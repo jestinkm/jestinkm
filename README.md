@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0B3C5D,50:1D6A96,100:328CC1&height=230&section=header&text=Jestin%20M%20K&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20Flutter%20%E2%80%A2%20AI%20Applications&descAlignY=62&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0B3C5D,50:1D6A96,100:328CC1&height=240&section=header&text=Jestin%20M%20K&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Full-Stack%20Developer%20%E2%80%A2%20Flutter%20%E2%80%A2%20AI%20Applications&descAlignY=64&descSize=18" width="100%"/>
 
 <a href="https://github.com/jestinkm">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=328CC1&center=true&vCenter=true&width=900&height=60&lines=Hi+there%2C+I'm+Jestin+%F0%9F%91%8B;Building+reliable+software+and+useful+products;Full-Stack+%7C+Java+%7C+Flutter+%7C+React;Exploring+AI%2FML+and+secure+systems;750%2B+LeetCode+%7C+CodeChef+4%E2%98%85;Always+learning.+Always+building." alt="Typing animation"/>
@@ -13,6 +13,8 @@
 <a href="https://github.com/jestinkm"><img src="https://img.shields.io/badge/GitHub-Follow-24292F?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://leetcode.com/u/Jestinkm/"><img src="https://img.shields.io/badge/LeetCode-750%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/></a>
 <a href="https://www.codechef.com/users/jestin25"><img src="https://img.shields.io/badge/CodeChef-4%E2%98%85-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/></a>
+<a href="https://www.hackerrank.com/profile/kmjestin25"><img src="https://img.shields.io/badge/HackerRank-4%20Certificates-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black"/></a>
+<a href="https://www.hackerearth.com/@kmjestin25"><img src="https://img.shields.io/badge/HackerEarth-Profile-2C3454?style=for-the-badge&logo=hackerearth&logoColor=white"/></a>
 
 <br/><br/>
 
@@ -26,37 +28,33 @@
 
 ## 👨‍💻 About Me
 
-```java
-public class Jestin {
-    String role       = "Full-Stack Developer & Team Lead";
-    String education  = "B.E. CSE @ K.S.R. Institute of Engineering and Technology (2027)";
-    String[] stack    = {"Java", "Spring Boot", "Flutter", "React", "Node.js", "Python"};
-    String[] loves    = {"Clean backends", "Mobile apps", "Applied AI", "Problem solving"};
-    String motto      = "Turning ideas into solutions.";
+<div align="center">
 
-    public void build() {
-        while (alive) { learn(); code(); ship(); repeat(); }
-    }
-}
-```
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=800&color=328CC1&background=0D111700&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=170&lines=%24+whoami;Jestin+M+K+%E2%80%94+Full-Stack+Developer+%26+Team+Lead;%24+cat+education.txt;B.E.+CSE+%40+K.S.R.+Institute+of+Engineering+and+Technology+%282027%29;%24+ls+skills%2F;Java+%7C+Spring+Boot+%7C+Flutter+%7C+React+%7C+Node.js+%7C+Python;%24+echo+%24MOTTO;Turning+ideas+into+solutions+%F0%9F%9A%80" alt="Terminal typing animation"/>
+
+</div>
 
 <table>
 <tr>
-<td width="60%">
+<td width="55%" valign="top">
 
-- 🎓 **B.E. Computer Science & Engineering** — Class of 2027
+- 🎓 **B.E. Computer Science & Engineering**, class of 2027
 - 💻 Full-stack developer building web and mobile products
 - ☕ Backend development with **Java & Spring Boot**
 - 📱 Cross-platform apps with **Flutter & Dart**
-- 🤖 AI/ML — face recognition, deepfake detection, secure systems
-- 🧠 **750+** LeetCode problems • ⭐ **CodeChef 4-Star**
-- 🏆 Multiple hackathon & symposium prize winner
-- 💼 Open to **internships and full-time opportunities**
+- 🤖 AI/ML: face recognition, deepfake detection, secure systems
+- 🧠 **750+** LeetCode problems, ⭐ **CodeChef 4-Star**
+- 🏆 Hackathon and symposium prize winner
+- 💼 Open to **internships and full-time roles**
 
 </td>
-<td width="40%" align="center">
+<td width="45%" align="center" valign="middle">
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=jestinkm&repo=Document-Verification-Using-Face-Recognition-Signature-Verification-and-Handwriting-Analysis&hide_border=true&show_owner=false" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jestinkm&theme=nord_dark" width="100%"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Status-Building%20something%20new-1D6A96?style=for-the-badge&logo=rocket&logoColor=white"/>
 
 </td>
 </tr>
@@ -212,9 +210,9 @@ timeline
 
 <br/>
 
-- Built full-stack features across frontend and backend
-- Worked on REST API development and integration
-- Collaborated with the team on project delivery
+- Performance-led internship extension for advanced development tasks
+- Contributed to live production projects: **LearningSaga**, **Vibhu** and **Lonny Studio**
+- Built full-stack features and worked on REST API development and integration
 
 </details>
 
@@ -223,6 +221,7 @@ timeline
 
 <br/>
 
+- Learned full-stack development: frontend, backend and database (**MySQL**)
 - Frontend and backend implementation for web applications
 - Database design and CRUD operations
 
@@ -246,9 +245,29 @@ timeline
 
 ---
 
-## 💻 Competitive Programming
+## 📜 Certifications
 
 <div align="center">
+
+<a href="https://www.hackerrank.com/certificates/2ece81e1798c"><img src="https://img.shields.io/badge/SQL%20(Basic)-HackerRank%20Verified-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black"/></a>
+<a href="https://www.hackerrank.com/certificates/f91dca283456"><img src="https://img.shields.io/badge/SQL%20(Intermediate)-HackerRank%20Verified-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black"/></a>
+<a href="https://www.hackerrank.com/certificates/140cc18ec253"><img src="https://img.shields.io/badge/SQL%20(Advanced)-HackerRank%20Verified-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black"/></a>
+<a href="https://www.hackerrank.com/certificates/5b1415f561ce"><img src="https://img.shields.io/badge/Java%20(Basic)-HackerRank%20Verified-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black"/></a>
+
+</div>
+
+---
+
+## 💻 Coding Profiles
+
+<div align="center">
+
+<a href="https://leetcode.com/u/Jestinkm/"><img src="https://img.shields.io/badge/LeetCode-Jestinkm-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/></a>
+<a href="https://www.codechef.com/users/jestin25"><img src="https://img.shields.io/badge/CodeChef-jestin25-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/></a>
+<a href="https://www.hackerrank.com/profile/kmjestin25"><img src="https://img.shields.io/badge/HackerRank-4%20Certificates-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black"/></a>
+<a href="https://www.hackerearth.com/@kmjestin25"><img src="https://img.shields.io/badge/HackerEarth-Profile-2C3454?style=for-the-badge&logo=hackerearth&logoColor=white"/></a>
+
+<br/><br/>
 
 <a href="https://leetcode.com/u/Jestinkm/">
 <img src="https://leetcard.jacoblin.cool/Jestinkm?theme=dark&font=Inter&ext=heatmap" width="48%"/>
@@ -256,6 +275,15 @@ timeline
 <a href="https://www.codechef.com/users/jestin25">
 <img src="https://codechef-readme-stats.vercel.app/api/card?username=jestin25&theme=dark" width="48%"/>
 </a>
+
+<br/><br/>
+
+| Platform | Handle | Highlights |
+|:---:|:---:|:---:|
+| 🟠 **LeetCode** | [Jestinkm](https://leetcode.com/u/Jestinkm/) | 750+ problems solved |
+| 🟤 **CodeChef** | [jestin25](https://www.codechef.com/users/jestin25) | 4-Star programmer |
+| 🟢 **HackerRank** | [kmjestin25](https://www.hackerrank.com/profile/kmjestin25) | Java badge • SQL (Basic, Intermediate, Advanced) & Java (Basic) certified |
+| 🔵 **HackerEarth** | [kmjestin25](https://www.hackerearth.com/@kmjestin25) | Active profile — problem solving & contests |
 
 </div>
 
