@@ -1,98 +1,177 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3C5D,50:1D6A96,100:328CC1&height=190&section=header&text=Jestin%20M%20K&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Full-Stack%20%7C%20AI%20Applications&descAlignY=62&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0B3C5D,50:1D6A96,100:328CC1&height=230&section=header&text=Jestin%20M%20K&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20Flutter%20%E2%80%A2%20AI%20Applications&descAlignY=62&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=2800&pause=900&color=328CC1&center=true&vCenter=true&width=850&lines=Building+reliable+software+and+useful+products;Full-Stack+Development+%7C+Java+%7C+Flutter;Exploring+AI%2FML+and+secure+systems;Always+learning.+Always+building."/>
+<a href="https://github.com/jestinkm">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=328CC1&center=true&vCenter=true&width=900&height=60&lines=Hi+there%2C+I'm+Jestin+%F0%9F%91%8B;Building+reliable+software+and+useful+products;Full-Stack+%7C+Java+%7C+Flutter+%7C+React;Exploring+AI%2FML+and+secure+systems;750%2B+LeetCode+%7C+CodeChef+4%E2%98%85;Always+learning.+Always+building." alt="Typing animation"/>
+</a>
 
 <br/>
 
-<a href="mailto:kmjestin25@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-0B3C5D?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/jestin-mk-8a403a323/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://github.com/jestinkm">
-<img src="https://img.shields.io/badge/GitHub-Follow-24292F?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="mailto:kmjestin25@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-0B3C5D?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/jestin-mk-8a403a323/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://github.com/jestinkm"><img src="https://img.shields.io/badge/GitHub-Follow-24292F?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://leetcode.com/u/Jestinkm/"><img src="https://img.shields.io/badge/LeetCode-750%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/></a>
+<a href="https://www.codechef.com/users/jestin25"><img src="https://img.shields.io/badge/CodeChef-4%E2%98%85-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/></a>
 
-<img src="https://komarev.com/ghpvc/?username=jestinkm&style=flat-square&color=1D6A96&label=Profile+Views"/>
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=jestinkm&style=for-the-badge&color=1D6A96&label=PROFILE+VIEWS"/>
+<img src="https://img.shields.io/github/followers/jestinkm?style=for-the-badge&logo=github&color=328CC1"/>
+<img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Full--Time-2ea44f?style=for-the-badge"/>
 
 </div>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
 
 ## 👨‍💻 About Me
 
-I am a **B.E. Computer Science and Engineering student at K.S.R. Institute of Engineering and Technology**, graduating in **2027**.
+```java
+public class Jestin {
+    String role       = "Full-Stack Developer & Team Lead";
+    String education  = "B.E. CSE @ K.S.R. Institute of Engineering and Technology (2027)";
+    String[] stack    = {"Java", "Spring Boot", "Flutter", "React", "Node.js", "Python"};
+    String[] loves    = {"Clean backends", "Mobile apps", "Applied AI", "Problem solving"};
+    String motto      = "Turning ideas into solutions.";
 
-I enjoy designing and developing practical software solutions, with interests in full-stack development, mobile applications, and applied Artificial Intelligence.
+    public void build() {
+        while (alive) { learn(); code(); ship(); repeat(); }
+    }
+}
+```
 
-- 🎓 B.E. Computer Science & Engineering — 2027
-- 💻 Full-Stack Developer
-- ☕ Java and Backend Development
-- 📱 Flutter Application Development
-- 🤖 AI/ML and Deep Learning Enthusiast
-- 🧠 750+ LeetCode Problems Solved
-- ⭐ CodeChef 4-Star Programmer
-- 🏆 Hackathon Prize Winner
-- 💼 Open to internships and full-time opportunities
+<table>
+<tr>
+<td width="60%">
+
+- 🎓 **B.E. Computer Science & Engineering** — Class of 2027
+- 💻 Full-stack developer building web and mobile products
+- ☕ Backend development with **Java & Spring Boot**
+- 📱 Cross-platform apps with **Flutter & Dart**
+- 🤖 AI/ML — face recognition, deepfake detection, secure systems
+- 🧠 **750+** LeetCode problems • ⭐ **CodeChef 4-Star**
+- 🏆 Multiple hackathon & symposium prize winner
+- 💼 Open to **internships and full-time opportunities**
+
+</td>
+<td width="40%" align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=jestinkm&repo=Document-Verification-Using-Face-Recognition-Signature-Verification-and-Handwriting-Analysis&hide_border=true&show_owner=false" width="100%"/>
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Arsenal
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,c,python,js,ts,html,css,react,nodejs,express,spring,flutter,dart,firebase,mongodb,mysql,postgres,git,github,postman,vscode&perline=7"/>
+<img src="https://skillicons.dev/icons?i=java,c,python,js,ts,html,css,react,nodejs,express,spring,flutter,dart,firebase,mongodb,mysql,postgres,redis,docker,git,github,postman,vscode&perline=8"/>
 
 </div>
 
+<br/>
+
+<details open>
+<summary><b>🔹 Click to expand / collapse — Skills by category</b></summary>
+
+<br/>
+
 | Category | Technologies |
 |---|---|
-| Programming | Java, C, Python, JavaScript |
-| Frontend | React, HTML, CSS, Tailwind CSS |
-| Backend | Node.js, Express.js, REST APIs |
-| Mobile | Flutter, Dart |
-| Database | MongoDB, MySQL, Firebase |
-| Tools | Git, GitHub, Postman, VS Code |
-| AI/ML | Face Recognition, Deepfake Detection, Python |
+| 🧑‍💻 **Languages** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) |
+| 🎨 **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
+| ⚙️ **Backend** | ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![REST](https://img.shields.io/badge/REST%20APIs-0B3C5D?style=flat-square) |
+| 📱 **Mobile** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) |
+| 🗄️ **Databases** | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) |
+| 🤖 **AI / ML** | ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Face Recognition](https://img.shields.io/badge/Face%20Recognition-0B3C5D?style=flat-square) ![Deepfake Detection](https://img.shields.io/badge/Deepfake%20Detection-1D6A96?style=flat-square) |
+| 🧰 **Tools & DevOps** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) |
+
+</details>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. AI-Based Multimodal Document Verification
+<table>
+<tr>
+<td width="50%" valign="top">
 
-An AI-powered document verification system combining face recognition, signature verification, and handwriting analysis.
+### 🪪 AI-Based Multimodal Document Verification
+*Final-year project*
 
-**Technologies:** React, FastAPI, Python, PyTorch, OpenCV, MongoDB
+Face recognition + signature verification + handwriting analysis, combined with adaptive score-level fusion for reliable document authentication.
 
-[View Repository](https://github.com/jestinkm/Document-Verification-Using-Face-Recognition-Signature-Verification-and-Handwriting-Analysis)
+`ArcFace` `Siamese ViT` `ViT + BiLSTM` `FastAPI` `React` `PyTorch` `OpenCV` `MongoDB`
 
-### 2. Real-Time Deepfake Detection
+**📊 97.8% overall accuracy** on a 3,750-sample dataset
 
-An AI-based system designed to identify manipulated digital media using deep learning techniques.
+[![Repo](https://img.shields.io/badge/View%20Repository-24292F?style=for-the-badge&logo=github)](https://github.com/jestinkm/Document-Verification-Using-Face-Recognition-Signature-Verification-and-Handwriting-Analysis)
 
-**Technologies:** Python, Deep Learning
+</td>
+<td width="50%" valign="top">
 
-[View Repository](https://github.com/jestinkm/Real-Time-Deepfake-Detection-Using-Deep-Learning-for-Secure-and-Trustworthy-Digital-Media)
+### 🎭 Real-Time Deepfake Detection
+*Secure & trustworthy digital media*
 
-[Watch Project Demo](https://youtu.be/8wVQ7h2xeZ8)
+Deep-learning system that identifies manipulated images and video in real time.
 
-### 3. Bookymet
+`Python` `Deep Learning` `OpenCV`
 
-A mobile application published on the Google Play Store.
+<br/><br/>
 
-**Focus:** Android Application Development
+[![Repo](https://img.shields.io/badge/View%20Repository-24292F?style=for-the-badge&logo=github)](https://github.com/jestinkm/Real-Time-Deepfake-Detection-Using-Deep-Learning-for-Secure-and-Trustworthy-Digital-Media)
+[![Demo](https://img.shields.io/badge/Watch%20Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/8wVQ7h2xeZ8)
 
-### 4. Chatbot Java
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-A Java-based chatbot application exploring conversational application development.
+### 📱 BookyMet
+*Live on the Google Play Store*
 
-[View Repository](https://github.com/jestinkm/chatbot-java-)
+Flutter-based sports turf booking app built during my internship at IGrade Labs.
+
+`Flutter` `Dart` `Firebase` `REST APIs`
 
 <br/>
+
+![Google Play](https://img.shields.io/badge/Google%20Play-Published-34A853?style=for-the-badge&logo=googleplay&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎟️ FairQueue
+*Fair, scalable, oversell-proof flash-sale ticketing*
+
+Virtual-queue ticketing app that keeps flash sales fair under heavy load, with real-time position updates.
+
+`Flutter` `Java 21` `Spring Boot` `Redis` `PostgreSQL` `WebSocket` `k6` `Docker`
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>🔽 More projects — click to explore</b></summary>
+
+<br/>
+
+| Project | What it does | Stack |
+|---|---|---|
+| 🧭 **CareerPilot AI** | Resume analysis, skill-gap detection, job matching, learning roadmaps and AI mock interviews | React · FastAPI · Gemini · Firebase |
+| 🎓 **Smart Attendance & Dress-Code Monitoring** | Face-recognition attendance with YOLO dress-code detection and 4-role RBAC (Student / Staff / HOD / Principal) | React · FastAPI · InsightFace · YOLO · MongoDB |
+| 🔐 **FaceSecure** | Biometric authentication with face recognition and blink-based liveness detection | Flask · OpenCV · MongoDB |
+| 🚚 **Fleet Management System** | Full-stack fleet tracking with an ML microservice, analytics dashboards and PDF reports | React · Node.js · SQLite · Flask · scikit-learn |
+| ✈️ **SKYNEXA** | Flight booking engine with multi-role admin panels | MERN · MongoDB Atlas |
+| 🤖 **DevSlot AI** | AI chatbot for booking company demo/service slots | React · FastAPI · MongoDB · OpenAI |
+| 🏛️ **Quantix 2K26 Portal** | Symposium team registration with Razorpay payments and admin dashboard | React · Node.js · MongoDB · Razorpay |
+| ☕ **Chatbot Java** | Conversational chatbot built in Java | Java — [Repo](https://github.com/jestinkm/chatbot-java-) |
+
+</details>
 
 <div align="center">
 
@@ -104,20 +183,50 @@ A Java-based chatbot application exploring conversational application developmen
 
 ---
 
-## 💼 Professional Experience
+## 💼 Experience Journey
 
-| Organization | Position | Duration |
-|---|---|---|
-| IGrade Labs | Developer / Team Lead | Feb 2025 – Present |
-| Imagivite Technology Pvt. Ltd. | Software Developer Intern | May 2025 – Aug 2025 |
-| Code Bind Technology | Software Developer Intern | Jul 2024 – Aug 2024 |
+```mermaid
+timeline
+    title Career Timeline
+    2023 : Started B.E. CSE
+    Jul-Aug 2024 : Software Developer Intern @ Code Bind Technology
+    Feb 2025 : Joined IGrade Labs as Developer / Team Lead
+    May-Aug 2025 : Software Developer Intern @ Imagivite Technology
+    2026 : Prizes at AI-REXA 26, NOVITAS 2K26 and QUANTIX 2K26
+    2027 : Graduating B.E. CSE
+```
 
-**Experience includes:**
-- Full-stack application development.
-- REST API development and integration.
-- Database design and CRUD operations.
-- Frontend and backend implementation.
-- Team collaboration and project delivery.
+<details>
+<summary><b>🏢 IGrade Labs — Developer / Team Lead (Feb 2025 – Present)</b></summary>
+
+<br/>
+
+- Led development of the **BookyMet** sports turf booking app, now live on Google Play
+- Designed and shipped REST APIs and database models for mobile clients
+- Coordinated tasks and delivery across the team
+
+</details>
+
+<details>
+<summary><b>🏢 Imagivite Technology Pvt. Ltd. — Software Developer Intern (May 2025 – Aug 2025)</b></summary>
+
+<br/>
+
+- Built full-stack features across frontend and backend
+- Worked on REST API development and integration
+- Collaborated with the team on project delivery
+
+</details>
+
+<details>
+<summary><b>🏢 Code Bind Technology — Software Developer Intern (Jul 2024 – Aug 2024)</b></summary>
+
+<br/>
+
+- Frontend and backend implementation for web applications
+- Database design and CRUD operations
+
+</details>
 
 ---
 
@@ -125,13 +234,13 @@ A Java-based chatbot application exploring conversational application developmen
 
 <div align="center">
 
-| Achievement | Recognition |
-|---|---|
-| AI-REXA 26 | 🥇 I Prize |
-| NOVITAS 2K26 | 🥈 II Prize |
-| QUANTIX 2K26 | 🥉 III Place |
-| LeetCode | 750+ Problems Solved |
-| CodeChef | 4-Star Programmer |
+| 🏅 Achievement | 🎖️ Recognition |
+|:---:|:---:|
+| **AI-REXA 26** | 🥇 I Prize |
+| **NOVITAS 2K26** | 🥈 II Prize |
+| **QUANTIX 2K26** | 🥉 III Place |
+| **LeetCode** | 🧠 750+ Problems Solved |
+| **CodeChef** | ⭐ 4-Star Programmer |
 
 </div>
 
@@ -142,11 +251,10 @@ A Java-based chatbot application exploring conversational application developmen
 <div align="center">
 
 <a href="https://leetcode.com/u/Jestinkm/">
-<img src="https://leetcard.jacoblin.cool/Jestinkm?theme=light&font=Inter&ext=heatmap" width="48%"/>
+<img src="https://leetcard.jacoblin.cool/Jestinkm?theme=dark&font=Inter&ext=heatmap" width="48%"/>
 </a>
-
 <a href="https://www.codechef.com/users/jestin25">
-<img src="https://codechef-readme-stats.vercel.app/api/card?username=jestin25&theme=light" width="48%"/>
+<img src="https://codechef-readme-stats.vercel.app/api/card?username=jestin25&theme=dark" width="48%"/>
 </a>
 
 </div>
@@ -157,13 +265,16 @@ A Java-based chatbot application exploring conversational application developmen
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=jestinkm&show_icons=true&theme=default&hide_border=true&rank_icon=github"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jestinkm&layout=compact&theme=default&hide_border=true"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=jestinkm&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&count_private=true"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jestinkm&layout=compact&theme=tokyonight&hide_border=true"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=jestinkm&theme=default&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=jestinkm&theme=tokyonight&hide_border=true"/>
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=jestinkm&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=8"/>
 
 </div>
 
@@ -173,7 +284,9 @@ A Java-based chatbot application exploring conversational application developmen
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jestinkm&theme=minimal&hide_border=true&area=true" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=jestinkm&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+
+<br/>
 
 <img src="https://raw.githubusercontent.com/jestinkm/jestinkm/output/github-contribution-grid-snake.svg" width="100%"/>
 
@@ -183,38 +296,50 @@ A Java-based chatbot application exploring conversational application developmen
 
 ## 🎯 Current Focus
 
-- Strengthening Data Structures and Algorithms.
-- Building scalable backend applications.
-- Exploring AI-powered applications.
-- Developing mobile applications using Flutter.
-- Improving system design and software engineering skills.
+```mermaid
+mindmap
+  root((Jestin))
+    Backend
+      Java and Spring Boot
+      Scalable APIs
+      System design
+    Mobile
+      Flutter
+      Play Store apps
+    AI
+      Face recognition
+      Deepfake detection
+      Secure systems
+    Problem Solving
+      DSA
+      LeetCode
+      CodeChef
+```
+
+- 🧩 Strengthening **Data Structures & Algorithms**
+- 🏗️ Building **scalable backend** applications
+- 🤖 Exploring **AI-powered** applications
+- 📱 Developing **Flutter** mobile apps
+- 🧱 Improving **system design** and software engineering skills
 
 ---
 
 ## 🤝 Let's Connect
 
-I am always interested in connecting with developers, collaborating on innovative projects, and exploring software engineering opportunities.
+I'm always happy to connect with developers, collaborate on innovative projects, and explore software engineering opportunities.
 
 <div align="center">
 
-<a href="mailto:kmjestin25@gmail.com">
-<img src="https://img.shields.io/badge/Email-kmjestin25%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/jestin-mk-8a403a323/">
-<img src="https://img.shields.io/badge/LinkedIn-Jestin%20M%20K-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/jestinkm">
-<img src="https://img.shields.io/badge/GitHub-jestinkm-24292F?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="mailto:kmjestin25@gmail.com"><img src="https://img.shields.io/badge/Email-kmjestin25%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/jestin-mk-8a403a323/"><img src="https://img.shields.io/badge/LinkedIn-Jestin%20M%20K-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://github.com/jestinkm"><img src="https://img.shields.io/badge/GitHub-jestinkm-24292F?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3000&pause=1000&color=1D6A96&center=true&vCenter=true&width=600&lines=Always+Learning.;Always+Building.;Turning+Ideas+Into+Solutions."/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=1D6A96&center=true&vCenter=true&width=600&lines=Always+Learning.;Always+Building.;Turning+Ideas+Into+Solutions.;Thanks+for+visiting+%F0%9F%92%99"/>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:328CC1,50:1D6A96,100:0B3C5D&height=110&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:328CC1,50:1D6A96,100:0B3C5D&height=120&section=footer&animation=twinkling"/>
 
 </div>
